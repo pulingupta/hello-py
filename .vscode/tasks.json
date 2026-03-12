@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Terraform Init",
+      "type": "shell",
+      "command": "terraform init",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Terraform Plan",
+      "type": "shell",
+      "command": "terraform plan -out=tfplan",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Terraform Apply",
+      "type": "shell",
+      "command": "terraform apply -auto-approve tfplan",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Hello.py",
+      "type": "shell",
+      "command": "python hello.py",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
